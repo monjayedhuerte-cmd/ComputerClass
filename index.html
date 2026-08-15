@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grade 2 Computer Class | Young Digital Explorers</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         BACKGROUND DECORATIONS
+    ========================== -->
+
+    <div class="floating-icon icon-1">💻</div>
+    <div class="floating-icon icon-2">⌨️</div>
+    <div class="floating-icon icon-3">🖱️</div>
+    <div class="floating-icon icon-4">⭐</div>
+    <div class="floating-icon icon-5">🚀</div>
+
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-icon">💻</div>
+
+            <div>
+                <strong>Young Digital</strong>
+                <span>Explorers</span>
+            </div>
+        </div>
+
+        <div class="class-badge">
+            Grade 2 • Computer
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main>
+
+
+        <!-- =========================
+             SECTION 1: WELCOME
+        ========================== -->
+
+        <section id="welcome" class="screen active">
+
+            <div class="welcome-content">
+
+                <div class="welcome-badge">
+                    ✨ WELCOME, YOUNG EXPLORERS! ✨
+                </div>
+
+                <h1>
+                    Welcome to<br>
+                    <span>Computer Class!</span>
+                </h1>
+
+                <p class="hero-description">
+                    Get ready to learn, explore, create,
+                    and have fun with computers!
+                </p>
+
+                <div class="computer-illustration">
+
+                    <div class="monitor">
+                        <div class="monitor-screen">
+                            <div class="screen-face">😊</div>
+                            <span>Hello!</span>
+                        </div>
+                    </div>
+
+                    <div class="monitor-stand"></div>
+                    <div class="monitor-base"></div>
+
+                    <div class="keyboard">
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                    </div>
+
+                </div>
+
+                <button class="main-button" onclick="nextSection('teacher')">
+                    Start Our Adventure
+                    <span>→</span>
+                </button>
+
+                <p class="small-text">
+                    🌟 Learning • Creating • Exploring 🌟
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SECTION 2: TEACHER
+        ========================== -->
+
+        <section id="teacher" class="screen">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+
+                    <span class="section-number">01</span>
+
+                    <div>
+                        <span class="eyebrow">LET'S BEGIN</span>
+                        <h2>Meet Your Teacher!</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="teacher-card">
+
+                    <div class="teacher-photo-wrapper">
+
+                        <div class="photo-decoration">⭐</div>
+
+                        <img
+                            src="teacher.jpg"
+                            alt="Teacher Photo"
+                            class="teacher-photo"
+                            onerror="this.style.display='none'; document.getElementById('photoPlaceholder').style.display='flex';"
+                        >
+
+                        <div id="photoPlaceholder" class="photo-placeholder">
+                            👨‍🏫
+                        </div>
+
+                    </div>
+
+
+                    <div class="teacher-info">
+
+                        <span class="eyebrow">YOUR COMPUTER TEACHER</span>
+
+                        <h2>Teacher Edjay</h2>
+
+                        <p>
+                            Hello, young explorers! I'm so happy to
+                            welcome you to our Computer Class.
+                        </p>
+
+                        <p>
+                            Together, we will discover how computers
+                            work, learn new skills, create fun things,
+                            and become responsible digital learners.
+                        </p>
+
+
+                        <div class="teacher-facts">
+
+                            <div class="fact">
+                                <span>💻</span>
+                                <strong>Technology</strong>
+                                <small>Learning</small>
+                            </div>
+
+                            <div class="fact">
+                                <span>🎨</span>
+                                <strong>Creativity</strong>
+                                <small>Creating</small>
+                            </div>
+
+                            <div class="fact">
+                                <span>🚀</span>
+                                <strong>Exploration</strong>
+                                <small>Discovering</small>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button class="next-button" onclick="nextSection('get-to-know')">
+                    Get to Know Your Classmates
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SECTION 3: GET TO KNOW
+        ========================== -->
+
+        <section id="get-to-know" class="screen">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+
+                    <span class="section-number">02</span>
+
+                    <div>
+                        <span class="eyebrow">YOUR TURN!</span>
+                        <h2>Let's Get to Know You</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="intro-message">
+                    <span class="big-emoji">👋</span>
+
+                    <div>
+                        <h3>Every explorer is special!</h3>
+                        <p>
+                            Tell us a little about yourself.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="student-form">
+
+                    <div class="form-group">
+
+                        <label for="studentName">
+                            👤 What is your name?
+                        </label>
+
+                        <input
+                            type="text"
+                            id="studentName"
+                            placeholder="Type your name here..."
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            🎨 Choose your favorite color
+                        </label>
+
+                        <div class="color-options">
+
+                            <button
+                                class="color-choice red"
+                                onclick="chooseColor(this, 'Red')">
+                            </button>
+
+                            <button
+                                class="color-choice blue"
+                                onclick="chooseColor(this, 'Blue')">
+                            </button>
+
+                            <button
+                                class="color-choice green"
+                                onclick="chooseColor(this, 'Green')">
+                            </button>
+
+                            <button
+                                class="color-choice yellow"
+                                onclick="chooseColor(this, 'Yellow')">
+                            </button>
+
+                            <button
+                                class="color-choice purple"
+                                onclick="chooseColor(this, 'Purple')">
+                            </button>
+
+                        </div>
+
+                        <p id="selectedColor" class="selection-text">
+                            Choose one!
+                        </p>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            ⭐ What do you like to do?
+                        </label>
+
+                        <div class="interest-options">
+
+                            <button onclick="chooseInterest(this)">
+                                🎨 Draw
+                            </button>
+
+                            <button onclick="chooseInterest(this)">
+                                🎮 Play
+                            </button>
+
+                            <button onclick="chooseInterest(this)">
+                                🎵 Sing
+                            </button>
+
+                            <button onclick="chooseInterest(this)">
+                                📚 Read
+                            </button>
+
+                            <button onclick="chooseInterest(this)">
+                                ⚽ Play Sports
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <button class="main-button" onclick="createStudentCard()">
+                        Create My Explorer Card
+                        <span>✨</span>
+                    </button>
+
+                </div>
+
+
+                <div id="studentCard" class="student-card hidden">
+
+                    <div class="card-star">⭐</div>
+
+                    <div class="avatar-circle">
+                        🧑‍💻
+                    </div>
+
+                    <span class="eyebrow">DIGITAL EXPLORER</span>
+
+                    <h2 id="cardName">Explorer</h2>
+
+                    <p>
+                        Welcome to Computer Class!
+                    </p>
+
+                    <div class="card-details">
+
+                        <span id="cardColor">
+                            🎨 Favorite Color
+                        </span>
+
+                        <span id="cardInterest">
+                            ⭐ Favorite Activity
+                        </span>
+
+                    </div>
+
+                    <div class="success-message">
+                        🎉 That's awesome!
+                    </div>
+
+                </div>
+
+
+                <button class="next-button" onclick="nextSection('learning')">
+                    Let's See What We'll Learn
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SECTION 4: LEARNING
+        ========================== -->
+
+        <section id="learning" class="screen">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+
+                    <span class="section-number">03</span>
+
+                    <div>
+                        <span class="eyebrow">OUR ADVENTURE</span>
+                        <h2>What Will We Learn?</h2>
+                    </div>
+
+                </div>
+
+
+                <p class="center-text">
+                    In Grade 2 Computer Class, we will learn
+                    many exciting things!
+                </p>
+
+
+                <div class="learning-grid">
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">💻</div>
+
+                        <h3>Computer Basics</h3>
+
+                        <p>
+                            Learn the important parts of a computer
+                            and what they do.
+                        </p>
+
+                    </div>
+
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">🖱️</div>
+
+                        <h3>Mouse Skills</h3>
+
+                        <p>
+                            Practice pointing, clicking,
+                            dragging, and scrolling.
+                        </p>
+
+                    </div>
+
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">⌨️</div>
+
+                        <h3>Keyboard Skills</h3>
+
+                        <p>
+                            Discover letters, numbers,
+                            keys, and simple typing.
+                        </p>
+
+                    </div>
+
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">🎨</div>
+
+                        <h3>Creating</h3>
+
+                        <p>
+                            Use computers to draw,
+                            type, design, and create.
+                        </p>
+
+                    </div>
+
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">🌐</div>
+
+                        <h3>Digital Safety</h3>
+
+                        <p>
+                            Learn how to use technology
+                            safely and responsibly.
+                        </p>
+
+                    </div>
+
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">🚀</div>
+
+                        <h3>Computer Adventures</h3>
+
+                        <p>
+                            Complete fun missions and
+                            discover new digital skills.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <button class="next-button" onclick="nextSection('rules')">
+                    Our Classroom Rules
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SECTION 5: RULES
+        ========================== -->
+
+        <section id="rules" class="screen">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+
+                    <span class="section-number">04</span>
+
+                    <div>
+                        <span class="eyebrow">OUR CLASS PROMISE</span>
+                        <h2>Computer Classroom Rules</h2>
+                    </div>
+
+                </div>
+
+
+                <p class="center-text">
+                    Great computer explorers know how to
+                    use technology responsibly.
+                </p>
+
+
+                <div class="rules-grid">
+
+                    <div class="rule-card">
+
+                        <div class="rule-number">1</div>
+
+                        <div>
+                            <h3>Be Ready to Learn</h3>
+                            <p>
+                                Come prepared and ready
+                                to participate.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="rule-card">
+
+                        <div class="rule-number">2</div>
+
+                        <div>
+                            <h3>Take Care of Computers</h3>
+                            <p>
+                                Handle computers, keyboards,
+                                and mice carefully.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="rule-card">
+
+                        <div class="rule-number">3</div>
+
+                        <div>
+                            <h3>Listen to Instructions</h3>
+                            <p>
+                                Listen carefully before
+                                clicking or starting.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="rule-card">
+
+                        <div class="rule-number">4</div>
+
+                        <div>
+                            <h3>Use Technology Properly</h3>
+                            <p>
+                                Use computers only for
+                                our learning activities.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="rule-card">
+
+                        <div class="rule-number">5</div>
+
+                        <div>
+                            <h3>Be Kind</h3>
+                            <p>
+                                Respect your teacher,
+                                classmates, and their work.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="rule-card">
+
+                        <div class="rule-number">6</div>
+
+                        <div>
+                            <h3>Keep Your Workspace Clean</h3>
+                            <p>
+                                Keep your computer area
+                                neat and organized.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="rule-card">
+
+                        <div class="rule-number">7</div>
+
+                        <div>
+                            <h3>Be a Responsible Digital Citizen</h3>
+                            <p>
+                                Make good and safe choices
+                                when using technology.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    id="promiseButton"
+                    class="promise-button"
+                    onclick="makePromise()">
+
+                    🤝 I Promise to Follow Our Rules
+
+                </button>
+
+
+                <div id="promiseMessage" class="promise-message hidden">
+
+                    <div class="promise-icon">🌟</div>
+
+                    <h2>Excellent!</h2>
+
+                    <p>
+                        You are ready to become a
+                        responsible Digital Explorer!
+                    </p>
+
+                </div>
+
+
+                <button
+                    id="rulesNext"
+                    class="next-button hidden"
+                    onclick="nextSection('challenge')">
+
+                    Take the Computer Challenge
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SECTION 6: CHALLENGE
+        ========================== -->
+
+        <section id="challenge" class="screen">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+
+                    <span class="section-number">05</span>
+
+                    <div>
+                        <span class="eyebrow">MISSION START</span>
+                        <h2>Computer Parts Challenge</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="quiz-card">
+
+                    <div class="quiz-progress">
+
+                        <span id="questionNumber">
+                            Question 1 of 5
+                        </span>
+
+                        <div class="progress-bar">
+                            <div id="progressFill"></div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="quiz-icon" id="quizIcon">
+                        🖱️
+                    </div>
+
+
+                    <h2 id="questionText">
+                        Which part do we use to move the pointer?
+                    </h2>
+
+
+                    <div id="answerButtons" class="answer-buttons">
+
+                        <button onclick="checkAnswer(this, true)">
+                            🖱️ Mouse
+                        </button>
+
+                        <button onclick="checkAnswer(this, false)">
+                            🖨️ Printer
+                        </button>
+
+                        <button onclick="checkAnswer(this, false)">
+                            🔊 Speaker
+                        </button>
+
+                    </div>
+
+
+                    <div id="quizFeedback" class="quiz-feedback"></div>
+
+                </div>
+
+
+                <button
+                    id="challengeNext"
+                    class="next-button hidden"
+                    onclick="nextSection('mission')">
+
+                    Continue to My First Mission
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SECTION 7: MISSION
+        ========================== -->
+
+        <section id="mission" class="screen">
+
+            <div class="mission-container">
+
+                <div class="mission-rocket">
+                    🚀
+                </div>
+
+                <span class="eyebrow">FINAL MISSION</span>
+
+                <h1>
+                    My First Computer Mission
+                </h1>
+
+                <p>
+                    Young Explorer, you have completed
+                    your first steps!
+                </p>
+
+
+                <div class="mission-box">
+
+                    <div class="mission-item">
+                        <span>01</span>
+                        <strong>Meet your teacher</strong>
+                        <b>✓</b>
+                    </div>
+
+                    <div class="mission-item">
+                        <span>02</span>
+                        <strong>Get to know your classmates</strong>
+                        <b>✓</b>
+                    </div>
+
+                    <div class="mission-item">
+                        <span>03</span>
+                        <strong>Learn our classroom rules</strong>
+                        <b>✓</b>
+                    </div>
+
+                    <div class="mission-item">
+                        <span>04</span>
+                        <strong>Complete the computer challenge</strong>
+                        <b>✓</b>
+                    </div>
+
+                </div>
+
+
+                <button class="main-button" onclick="nextSection('agreement')">
+                    Complete My Mission
+                    <span>🏆</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SECTION 8: AGREEMENT
+        ========================== -->
+
+        <section id="agreement" class="screen">
+
+            <div class="agreement-container">
+
+                <div class="trophy">
+                    🏆
+                </div>
+
+                <span class="eyebrow">MISSION COMPLETE</span>
+
+                <h1>
+                    Welcome to the<br>
+                    <span>Computer Class!</span>
+                </h1>
+
+                <div class="agreement-card">
+
+                    <h2>
+                        I Am a Digital Explorer
+                    </h2>
+
+                    <p>
+                        I will take care of our computers.
+                    </p>
+
+                    <p>
+                        I will listen to my teacher.
+                    </p>
+
+                    <p>
+                        I will respect my classmates.
+                    </p>
+
+                    <p>
+                        I will use technology responsibly.
+                    </p>
+
+                    <p>
+                        I will always try my best!
+                    </p>
+
+                    <button
+                        class="promise-button"
+                        onclick="completeClass()">
+
+                        ✋ I Agree!
+
+                    </button>
+
+                </div>
+
+
+                <div id="finalMessage" class="final-message hidden">
+
+                    <div class="celebration">
+                        🎉 ⭐ 🚀 💻 ⭐ 🎉
+                    </div>
+
+                    <h2>
+                        You're Ready, Digital Explorer!
+                    </h2>
+
+                    <p>
+                        Let's learn, create, explore,
+                        and have fun together!
+                    </p>
+
+                    <strong>
+                        See you in Computer Class!
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <p>
+            💻 Grade 2 Computer Class
+        </p>
+
+        <span>
+            Learn • Create • Explore
+        </span>
+
+    </footer>
+
+
+    <!-- CONFETTI CONTAINER -->
+
+    <div id="confetti"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
